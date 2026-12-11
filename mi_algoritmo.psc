@@ -1,24 +1,27 @@
+
 Algoritmo calculadora
-
-    Definir nombre Como Cadena
+    Definir nombre, continuar Como Cadena
     Definir option Como Entero
-    Definir numero1, numero2, resultado Como Real
+    Definir numero1, numero2, resultado Como Entero
 
-    Imprimir "=======CALCULADORO HOLAMUNDO!!!!!!!!========="
+    Imprimir "======= CALCULADORA HOLAMUNDO ======="
     Imprimir "Escribe tu nombre:"
     Leer nombre
+    Escribir "Hola ", nombre, "! Preparate para el examen!"
 
-    Escribir "Hola ", nombre, "! Preparate para el examen de matematicas!!!!"
+    continuar <- "S"
 
-    Repetir
+    Mientras continuar = "S" O continuar = "s" Hacer
 
         Imprimir ""
-        Imprimir "=========0101010101==========="
+        Imprimir "========= CALCULADORA ========="
         Imprimir "1. Sumar"
         Imprimir "2. Restar"
         Imprimir "3. Multiplicar"
         Imprimir "4. Dividir"
-        Imprimir "0. SALLDAAAAAAAAAAA!!!!!!!!!!!!!!!"
+        Imprimir "0. SALIDA"
+
+        Imprimir "Elige una opcion:"
         Leer option
 
         Si option >= 1 Y option <= 4 Entonces
@@ -39,21 +42,29 @@ Algoritmo calculadora
                     Si numero2 <> 0 Entonces
                         resultado <- numero1 / numero2
                     SiNo
-                        Imprimir "Division entre cero no existe. jajajjaj"
+                        Imprimir "Division entre cero no existe jajaja"
                     FinSi
             FinSegun
 
             Si option <> 4 O numero2 <> 0 Entonces
-                Imprimir "Ahora sabes que: ", resultado
+                Imprimir "Resultado: ", resultado
             FinSi
 
         SiNo
             Si option <> 0 Entonces
-                Imprimir "ERRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRROR! Aprende a elegir, por favor."
+                Imprimir "ERROR! Elige una opcion del 1 al 4."
             FinSi
         FinSi
 
-    Hasta Que option = 0
+        Si option <> 0 Entonces
+            Imprimir "======================="
+            Imprimir "Quieres continuar? S/N"
+            Leer continuar
+        SiNo
+            continuar <- "N"
+        FinSi
+
+    FinMientras
 
     Imprimir "ADIOOOOOOS! Sobreviviste a las matematicas!"
 
